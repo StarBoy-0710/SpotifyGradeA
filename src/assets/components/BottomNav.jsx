@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 
 const BottomNav = () => {
   return (
-    <div className="fixed bottom-0 left-0 right-0 h-16 bg-zinc-800 border-t border-zinc-800 flex items-center justify-around z-30">
+    <div className="fixed bottom-0 left-0 right-0 h-16 bg-[#121212]/95 border-t border-zinc-800 flex items-center justify-around z-30">
       <div className="flex flex-col items-center text-xs text-white">
         <Link to="/" href="">
           <IoHomeOutline size={25} />

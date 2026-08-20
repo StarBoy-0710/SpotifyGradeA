@@ -32,3 +32,14 @@ const NewAlbum = [
 ];
 // brer spread operator derm3 them array jol code 
 export const recentData = [...songsData, ...NewAlbum];
+
+export const categoryData = [
+  { id: 1, title: "Pop", color: "from-[#9b3a6e] to-[#732952]" },
+  { id: 2, title: "Hip-Hop", color: "from-[#d95328] to-[#b33a15]" },
+  { id: 3, title: "R&B / Soul", color: "from-[#6b52b3] to-[#4353a3]" },
+  { id: 4, title: "K-Pop", color: "from-[#1b8a96] to-[#126b75]" },
+  { id: 5, title: "Electronic", color: "from-[#16a065] to-[#0d7347]" },
+  { id: 6, title: "Rock", color: "from-[#6b353b] to-[#b83b38]" },
+  { id: 7, title: "Classical", color: "from-[#a87413] to-[#7d5206]" },
+  { id: 8, title: "Jazz", color: "from-[#12696e] to-[#0c4a4e]" },
+];
